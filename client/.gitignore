@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python virtual environments
+.venv/
+server/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+server/data/*_cache.json
+server/src/cache/
+
+
+# Cache files
+server/data/*_cache.json
+server/src/cache/
